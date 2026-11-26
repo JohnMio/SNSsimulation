@@ -1,7 +1,6 @@
-#logo{
-    padding: 10px 0px;
-    width: 72px;
-    height: 72px;
+/* boxの計算をborder-boxに設定 */
+*{
+    box-sizing: border-box;
 }
 body{
     margin:0;
@@ -11,10 +10,20 @@ body{
     padding: 20px;
     text-align: center;
     display: flex;
-
+}
+#logo{
+    padding: 10px 0px;
+    width: 72px;
+    height: 72px;
 }
 .header h1{
     color: white;
     font-size: 30px;
     padding: 10px;
+}
+/* 画面全体の設定 */
+.layout{
+    display: flex;
+    /* 高さが変わった場合に備えてheightじゃなくてmin-heightを使用 */
+    min-height: calc(100vh - 112px);
 }
