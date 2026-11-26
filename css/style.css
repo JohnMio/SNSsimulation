@@ -27,3 +27,9 @@ body{
     /* 高さが変わった場合に備えてheightじゃなくてmin-heightを使用 */
     min-height: calc(100vh - 112px);
 }
+.sidebar{
+    width : 20vw;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+}
