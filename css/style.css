@@ -9,13 +9,14 @@ body{
 .header{
     background-color: #1F448D;
     padding: 10px;
-    text-align: center;
     display: flex;
+    align-items: center;
+    gap: 10px;
     border-radius: 10px 10px 0 0;
 }
 #logo{
-    width: 72px;
-    height: 72px;
+    width: 60px;
+    height: 60px;
 }
 .header h1{
     color: white;
@@ -40,11 +41,15 @@ body{
     flex: 1;
     min-width: 0;
     background-color: white;
+    margin: 10px;
     padding: 20px;
+    border-radius: 10px;
 }
 .analysis-panel{
     width: 400px;
     background-color: white;
+    margin: 10px;
     padding: 20px;
     border-left: 1px solid #ccc;
+    border-radius: 10px;
 }
