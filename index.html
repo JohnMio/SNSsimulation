@@ -19,6 +19,7 @@
     </header>
     <div class="layout">
         <!-- 左側メニュー部分 -->
+        <!-- ハンバーガーメニューにして折りたたむ可能性あり -->
         <aside class="sidebar">
             <nav class="sidebar-nav">
                 <div class="menu-group">
@@ -55,7 +56,7 @@
                 </form>
                 <button id="simulateButton">シミュレーション開始</button>
             </section>
-            <!-- タイムライン表示部分 -->
+            <!-- AIの反応予想タイムライン -->
             <section class="timeline-section">
                 <h2>タイムライン</h2>
                 <div id="timeline">
@@ -63,6 +64,21 @@
                 </div>
             </section>
         </main>
+        <aside class="analysis-panel">
+            <h2>分析結果</h2>
+            <section class="risk-section">
+                <h3>炎上リスク評価</h3>
+                <div id="riskEvaluation">
+                    <!-- ここに炎上リスクの評価結果が表示される -->
+                </div>
+            </section>
+            <section class="reaction-section">
+                <h3>原因分析</h3>
+                <div id="aiReactions">
+                    <!-- ここにAIの原因予想が表示される -->
+                </div>
+            </section>
+        </aside>
     </div>
 
 </body>
